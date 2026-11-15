@@ -235,6 +235,3 @@ Potential extensions include:
 - Conversation history
 - Automated evaluation of retrieval and answer quality
 
-## License
-
-No license is specified in the provided project files. Add a `LICENSE` file before distributing the project if you want to define how others may use, modify, or redistribute it.
